@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Prism3D</string>
+    <string name="studio_tagline">3D Modeling, Rigging &amp; Cycles Studio</string>
+    <string name="tab_model">Model</string>
+    <string name="tab_sculpt">Sculpt</string>
+    <string name="tab_rig_anim">Rig &amp; Anim</string>
+    <string name="tab_uv_paint">UV &amp; Paint</string>
+    <string name="tab_shader_render">Shader &amp; Render</string>
+    <string name="action_undo">Undo</string>
+    <string name="action_redo">Redo</string>
+    <string name="action_projects">Projects</string>
+    <string name="action_save">Save</string>
+    <string name="action_reset_view">Reset View</string>
+    <string name="action_render_cycles">Render Cycles</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "Prism3D",
+  "description": "Full-featured 3D modeling, sculpting, rigging, keyframe animation, UV shader node editor, and Cycles raytracing studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
